@@ -4,6 +4,8 @@
 
 ## 1. 当前主线（必读）
 
+0. `docs/vnext-cutover-record-2026-05-27.md`
+   - vNext 已成为旧浏览器插件主线的接受替代候选；本仓默认进入维护 / 参考模式。
 1. `docs/kernel-architecture.md`
    - Kernel 引擎架构：6 大子系统、50 模块、消息协议、事件总线。
 2. `docs/background-mode-design-2026-06.md`
