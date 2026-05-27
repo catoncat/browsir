@@ -1,5 +1,12 @@
 # Browser Brain + Loop + CDP + Local WS
 
+> Maintenance notice: Browser Brain Loop vNext has passed the repo-side Level 2
+> cutover gate and is now the accepted replacement candidate for this old
+> extension mainline. Start new replacement/cutover work from
+> `catoncat/Snowy` and `docs/vnext-cutover-record-2026-05-27.md`; use this
+> repository for maintenance, reference, and rollback archaeology unless a
+> task explicitly targets old-mainline behavior.
+
 这是一个可运行的 MVP：
 
 - 浏览器侧（MV3 Extension）做 Planner + Loop Engine
@@ -15,6 +22,7 @@
 文档入口：
 
 - 总索引：`docs/README.md`
+- vNext 切换记录：`docs/vnext-cutover-record-2026-05-27.md`
 - 当前实现基线（必读）：`docs/kernel-alignment-2026-02-25.md`
 - 非 UI 架构蓝图：`docs/non-ui-architecture-blueprint.md`
 - pi-mono runtime 对比：`docs/pi-mono-runtime-comparison.md`
