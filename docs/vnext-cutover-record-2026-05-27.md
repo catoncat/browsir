@@ -30,9 +30,11 @@ Current accepted vNext main state:
 - PR #2: accepted repo-side Level 2 evidence pack
 - PR #3: fixed the cutover rollback timestamp drift blocker
 - PR #4: recorded release execution evidence
-- accepted main commit after PR #4: `39d51f2b2dbea22fbe0c9faaa6cce7b9b92a144f`
+- PR #5: added the repeatable MV3 release package command
+- accepted main commit after PR #5: `afeb54e2430df0ecdf9cf47fecb8d8697987e2c2`
 - final cutover gate command: `bun run release:cutover:status`
 - final cutover gate result: `ok: true`
+- final cutover gate refreshed at: 2026-05-27T02:28:39.617Z
 - final gate coverage: acceptance docs, extension build, real Chromium MV3 smoke, repo-wide check, live queue, active leases
 - live queue entries: `0`
 - active leases: `0`
@@ -40,8 +42,9 @@ Current accepted vNext main state:
 
 Local release artifact produced during the vNext release pass:
 
-- artifact: `.ml-cache/release-artifacts/browser-brain-loop-next-mv3-247b2fa.zip`
-- SHA256: `842fb6e248dbc04502cf7ea446e0f9eb4bdd85af60a370907e88498dbae7ab2f`
+- command: `bun run release:package:mv3`
+- artifact: `.ml-cache/release-artifacts/browser-brain-loop-next-mv3-afeb54e.zip`
+- SHA256: `82477b982d33ab0a755e7cd20028119cba99d2b5d97100332220ed6c160b0443`
 - manifest: `Browser Brain Loop Next`, MV3, version `0.0.1`
 
 ## Operating Rule
